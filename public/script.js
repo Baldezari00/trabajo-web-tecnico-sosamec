@@ -669,10 +669,10 @@ if (marcaContactSelect && marcaContactOtra) {
 // ENVÍO DE FORMULARIOS CON EMAILJS
 // ========================================
 const EMAILJS_CONFIG = {
-    publicKey:        'ZkcqPZTA0qAc_Ix5Q',
-    serviceId:        'service_tm5prin',
-    templateIdQuick:  'template_30c8b7q',
-    templateIdContact:'template_e6fne7l'
+    publicKey:        'QDrAJ3mvgIEfT5939',
+    serviceId:        'service_c5pib8o',
+    templateIdQuick:  'template_9vxcs1m',
+    templateIdContact:'template_goh29tr'
 };
 
 (function () {
