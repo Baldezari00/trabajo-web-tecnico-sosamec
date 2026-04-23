@@ -545,13 +545,6 @@ async function changePassword() {
     showToast('✓ Contraseña cambiada exitosamente');
 }
 
-// ========================================
-// FINALIZAR EDICIÓN
-// ========================================
-function finalizeEditing() {
-    closeAdminPanel();
-    showToast('✓ Cambios guardados y aplicados');
-}
 
 // ========================================
 // SISTEMA DE TEMAS
